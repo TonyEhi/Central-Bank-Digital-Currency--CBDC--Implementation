@@ -191,7 +191,6 @@
     (var-set total-supply (- (var-get total-supply) amount))
     (record-transaction tx-sender tx-sender amount "burn")
     (ok amount)))
-
 ;; SIP-010 Standard Functions
 (define-public (transfer (amount uint) (sender principal) (recipient principal) (memo (optional (buff 34))))
   (begin
