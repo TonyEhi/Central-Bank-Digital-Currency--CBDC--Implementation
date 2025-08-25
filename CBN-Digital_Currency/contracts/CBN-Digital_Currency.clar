@@ -85,7 +85,6 @@
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
     (ok (map-delete authorized-operators operator))))
-
 ;; Account management functions
 (define-public (freeze-account (account principal))
   (begin
