@@ -30,7 +30,6 @@
 (define-map account-daily-limits principal uint)
 (define-map account-daily-spent principal uint)
 (define-map account-last-reset-day principal uint)
-
 ;; Transaction tracking for compliance
 (define-map transaction-history 
   uint 
