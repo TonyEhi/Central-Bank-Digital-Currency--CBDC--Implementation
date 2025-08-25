@@ -127,7 +127,6 @@
 
 (define-private (is-account-blacklisted (account principal))
   (default-to false (map-get? account-blacklisted account)))
-
 ;; Manual day counter for daily limits (updated by central bank)
 (define-data-var day-counter uint u1)
 
