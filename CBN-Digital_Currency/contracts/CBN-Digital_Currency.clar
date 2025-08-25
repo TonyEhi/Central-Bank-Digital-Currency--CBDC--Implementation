@@ -71,7 +71,6 @@
     (get-token-uri () (response (optional (string-utf8 256)) uint))
   )
 )
-
 ;; Authorization functions
 (define-private (is-authorized-operator (sender principal))
   (or (is-eq sender contract-owner)
