@@ -110,7 +110,6 @@
   (begin
     (asserts! (is-authorized-operator tx-sender) err-owner-only)
     (ok (map-set account-daily-limits account limit))))
-
 ;; Contract control functions
 (define-public (freeze-contract)
   (begin
