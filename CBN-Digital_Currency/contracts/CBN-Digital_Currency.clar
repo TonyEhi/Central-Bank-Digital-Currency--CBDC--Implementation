@@ -168,7 +168,6 @@
           timestamp: (var-get day-counter),
           tx-type: tx-type
         }))))
-
 ;; Core token functions
 (define-public (mint (recipient principal) (amount uint))
   (begin
